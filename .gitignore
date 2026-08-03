@@ -1,0 +1,24 @@
+.env
+.env.*
+!.env.example
+
+
+# Python environments
+venv/
+.venv/
+env/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local vector databases
+db/
+chroma_db/
+chroma_database/
+
+# Generated extraction output
+extracted_images/
+outputs/
+temp/
